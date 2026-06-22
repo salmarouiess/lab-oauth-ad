@@ -1,0 +1,20 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno (NUNCA subir secretos: usa los .env.example)
+.env
+*.env
+!*.env.example
+
+# Base de datos local (se regenera automáticamente)
+backend/data/
+*.db
+*.db-shm
+*.db-wal
+
+# Builds
+dist/
+build/
+
+# Sistema
+.DS_Store
